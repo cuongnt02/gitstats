@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "gitstats"
+version = "0.1.8"
+dependencies = [
+		"gitdb==4.0.12",
+		"GitPython==3.1.46"
+]
+
+[project.scripts]
+gitstats = "gitstats.__main__:main"
